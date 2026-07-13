@@ -93,3 +93,9 @@ Datasets:
 - [PHM 2010 Data Challenge](https://www.kaggle.com/datasets/rabahba/phm-data-challenge-2010)
 
 Place data in the paths referenced in each notebook's data loading cells.
+
+---
+
+## Author
+
+Built by **[Karan Khatavkar](https://karankh.tech)** — AI/ML engineer (LLM, RAG & NLP), open to freelance & contract work.
